@@ -328,16 +328,15 @@ Future<void> _pickImageAndScan() async {
           children: [
             DrawerHeader(
               decoration: BoxDecoration(color: primaryColor),
-              child: Column(
+              child: Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  Image.asset('assets/logo.png', height: 80, width: 80),
-                  const SizedBox(height: 10),
+                  Image.asset('assets/logo.png', height: 40, width: 50),
                   Text(
                     'Scan IT',
                     style: GoogleFonts.saira(
                       color: Colors.white,
-                      fontSize: 24,
+                      fontSize: 34,
                       fontWeight: FontWeight.bold,
                     ),
                   ),
@@ -398,7 +397,16 @@ Future<void> _pickImageAndScan() async {
     final backgroundColor = _getBackgroundColor(context);
     final textColor = _getTextColor(context);
 
-    return Scaffold(
+    return 
+    WillPopScope(
+    onWillPop: () async {
+      if (_isDrawerOpen) {
+        setState(() => _isDrawerOpen = false);
+        return false; // ✅ Prevent app from closing
+      }
+      return true; // ✅ Allow normal back behavior if drawer is closed
+    },
+    child: Scaffold(
       body: Stack(
         children: [
           Scaffold(
@@ -442,7 +450,7 @@ Future<void> _pickImageAndScan() async {
           ),
         ],
       ),
-    );
+    ));
   }
 
   Widget _buildFloatingButtons(BuildContext context) {
