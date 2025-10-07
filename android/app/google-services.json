@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "888634645162",
+    "project_id": "scanit-7b6d3",
+    "storage_bucket": "scanit-7b6d3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:888634645162:android:524f7a46370d0149708ed3",
+        "android_client_info": {
+          "package_name": "com.nexifylab.scanit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNcCDrElxBEAoxSm7hpQIxOwa31GeiI0c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
